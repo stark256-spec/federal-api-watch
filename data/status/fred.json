@@ -2,23 +2,10 @@
   "slug": "fred",
   "name": "FRED Economic Data API",
   "current_status": "down",
-  "current_latency_ms": 310,
-  "last_checked": "2026-11-30T04:11:16.386302+00:00",
+  "current_latency_ms": 149,
+  "last_checked": "2026-11-30T15:22:42.678247+00:00",
   "uptime_7d": 0.45,
   "history": [
-    {
-      "slug": "fred",
-      "timestamp": "2026-08-22T09:19:31.395225+00:00",
-      "status": "down",
-      "status_code": 400,
-      "latency_ms": 381,
-      "body_hash": "1080bed3d7185b91",
-      "schema_sample": [
-        "error_code",
-        "error_message"
-      ],
-      "error": null
-    },
     {
       "slug": "fred",
       "timestamp": "2026-08-22T09:49:08.544252+00:00",
@@ -8720,6 +8707,19 @@
       "status": "down",
       "status_code": 400,
       "latency_ms": 310,
+      "body_hash": "1080bed3d7185b91",
+      "schema_sample": [
+        "error_code",
+        "error_message"
+      ],
+      "error": null
+    },
+    {
+      "slug": "fred",
+      "timestamp": "2026-11-30T15:22:42.678247+00:00",
+      "status": "down",
+      "status_code": 400,
+      "latency_ms": 149,
       "body_hash": "1080bed3d7185b91",
       "schema_sample": [
         "error_code",
