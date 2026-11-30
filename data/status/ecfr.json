@@ -2,23 +2,10 @@
   "slug": "ecfr",
   "name": "eCFR API",
   "current_status": "up",
-  "current_latency_ms": 139,
-  "last_checked": "2026-11-29T23:06:23.220283+00:00",
+  "current_latency_ms": 118,
+  "last_checked": "2026-11-30T04:11:16.384769+00:00",
   "uptime_7d": 100.0,
   "history": [
-    {
-      "slug": "ecfr",
-      "timestamp": "2026-08-22T08:45:22.511470+00:00",
-      "status": "up",
-      "status_code": 200,
-      "latency_ms": 216,
-      "body_hash": "9a717a7eaae79e76",
-      "schema_sample": [
-        "meta",
-        "titles"
-      ],
-      "error": null
-    },
     {
       "slug": "ecfr",
       "timestamp": "2026-08-22T09:19:31.392902+00:00",
@@ -8735,6 +8722,19 @@
       "status": "up",
       "status_code": 200,
       "latency_ms": 139,
+      "body_hash": "be7cb29de3a1acf9",
+      "schema_sample": [
+        "meta",
+        "titles"
+      ],
+      "error": null
+    },
+    {
+      "slug": "ecfr",
+      "timestamp": "2026-11-30T04:11:16.384769+00:00",
+      "status": "up",
+      "status_code": 200,
+      "latency_ms": 118,
       "body_hash": "be7cb29de3a1acf9",
       "schema_sample": [
         "meta",
