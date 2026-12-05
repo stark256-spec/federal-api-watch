@@ -8,6 +8,14 @@
     <atom:link href="https://stark256-spec.github.io/federal-api-watch/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+      <title>Census Bureau ACS API: up → down</title>
+      <link>https://stark256-spec.github.io/federal-api-watch/</link>
+      <description>Census Bureau ACS API changed status from up to down</description>
+      <pubDate>2026-12-05T02:03:52.809355+00:00</pubDate>
+      <guid isPermaLink="false">census-acs-2026-12-05T02:03:52.809355+00:00</guid>
+    </item>
+    
+    <item>
       <title>NASA APOD API: up → down</title>
       <link>https://stark256-spec.github.io/federal-api-watch/</link>
       <description>NASA APOD API changed status from up to down</description>
@@ -221,14 +229,6 @@
       <description>Census Bureau ACS API changed status from degraded to up</description>
       <pubDate>2026-10-18T05:36:25.267751+00:00</pubDate>
       <guid isPermaLink="false">census-acs-2026-10-18T05:36:25.267751+00:00</guid>
-    </item>
-    
-    <item>
-      <title>Census Bureau ACS API: up → degraded</title>
-      <link>https://stark256-spec.github.io/federal-api-watch/</link>
-      <description>Census Bureau ACS API changed status from up to degraded</description>
-      <pubDate>2026-10-18T00:59:53.231921+00:00</pubDate>
-      <guid isPermaLink="false">census-acs-2026-10-18T00:59:53.231921+00:00</guid>
     </item>
     
     <item>

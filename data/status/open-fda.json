@@ -2,23 +2,10 @@
   "slug": "open-fda",
   "name": "openFDA API",
   "current_status": "up",
-  "current_latency_ms": 268,
-  "last_checked": "2026-12-04T19:31:33.809970+00:00",
+  "current_latency_ms": 510,
+  "last_checked": "2026-12-05T02:03:52.811504+00:00",
   "uptime_7d": 99.55,
   "history": [
-    {
-      "slug": "open-fda",
-      "timestamp": "2026-08-22T11:57:17.912421+00:00",
-      "status": "up",
-      "status_code": 200,
-      "latency_ms": 556,
-      "body_hash": "225e4d2c064ab082",
-      "schema_sample": [
-        "meta",
-        "results"
-      ],
-      "error": null
-    },
     {
       "slug": "open-fda",
       "timestamp": "2026-08-22T12:34:27.572353+00:00",
@@ -8731,6 +8718,19 @@
       "status": "up",
       "status_code": 200,
       "latency_ms": 268,
+      "body_hash": "74bcb653d63d3499",
+      "schema_sample": [
+        "meta",
+        "results"
+      ],
+      "error": null
+    },
+    {
+      "slug": "open-fda",
+      "timestamp": "2026-12-05T02:03:52.811504+00:00",
+      "status": "up",
+      "status_code": 200,
+      "latency_ms": 510,
       "body_hash": "74bcb653d63d3499",
       "schema_sample": [
         "meta",
