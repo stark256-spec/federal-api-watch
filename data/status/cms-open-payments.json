@@ -2,22 +2,10 @@
   "slug": "cms-open-payments",
   "name": "CMS Open Payments API",
   "current_status": "down",
-  "current_latency_ms": 340,
-  "last_checked": "2026-12-07T04:27:22.382056+00:00",
+  "current_latency_ms": 424,
+  "last_checked": "2026-12-07T15:57:10.181949+00:00",
   "uptime_7d": 0.0,
   "history": [
-    {
-      "slug": "cms-open-payments",
-      "timestamp": "2026-08-22T15:43:15.329928+00:00",
-      "status": "down",
-      "status_code": 404,
-      "latency_ms": 327,
-      "body_hash": "c83cf34593c13b51",
-      "schema_sample": [
-        "message"
-      ],
-      "error": null
-    },
     {
       "slug": "cms-open-payments",
       "timestamp": "2026-08-22T15:57:14.275268+00:00",
@@ -8064,6 +8052,18 @@
       "status": "down",
       "status_code": 404,
       "latency_ms": 340,
+      "body_hash": "c83cf34593c13b51",
+      "schema_sample": [
+        "message"
+      ],
+      "error": null
+    },
+    {
+      "slug": "cms-open-payments",
+      "timestamp": "2026-12-07T15:57:10.181949+00:00",
+      "status": "down",
+      "status_code": 404,
+      "latency_ms": 424,
       "body_hash": "c83cf34593c13b51",
       "schema_sample": [
         "message"
