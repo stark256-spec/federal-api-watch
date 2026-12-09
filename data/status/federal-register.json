@@ -2,26 +2,10 @@
   "slug": "federal-register",
   "name": "Federal Register API",
   "current_status": "up",
-  "current_latency_ms": 293,
-  "last_checked": "2026-12-08T16:07:18.509691+00:00",
+  "current_latency_ms": 428,
+  "last_checked": "2026-12-09T01:49:33.358313+00:00",
   "uptime_7d": 99.11,
   "history": [
-    {
-      "slug": "federal-register",
-      "timestamp": "2026-08-22T16:47:13.119665+00:00",
-      "status": "up",
-      "status_code": 200,
-      "latency_ms": 2148,
-      "body_hash": "0b79529f3e3b2651",
-      "schema_sample": [
-        "count",
-        "description",
-        "next_page_url",
-        "results",
-        "total_pages"
-      ],
-      "error": null
-    },
     {
       "slug": "federal-register",
       "timestamp": "2026-08-22T17:13:24.980402+00:00",
@@ -10724,6 +10708,22 @@
       "status": "up",
       "status_code": 200,
       "latency_ms": 293,
+      "body_hash": "5c5d191a0d91941d",
+      "schema_sample": [
+        "count",
+        "description",
+        "next_page_url",
+        "results",
+        "total_pages"
+      ],
+      "error": null
+    },
+    {
+      "slug": "federal-register",
+      "timestamp": "2026-12-09T01:49:33.358313+00:00",
+      "status": "up",
+      "status_code": 200,
+      "latency_ms": 428,
       "body_hash": "5c5d191a0d91941d",
       "schema_sample": [
         "count",
