@@ -2,23 +2,10 @@
   "slug": "noaa-climate",
   "name": "NOAA Climate Data Online API",
   "current_status": "down",
-  "current_latency_ms": 303,
-  "last_checked": "2026-12-09T13:59:38.907434+00:00",
+  "current_latency_ms": 421,
+  "last_checked": "2026-12-10T04:57:10.579183+00:00",
   "uptime_7d": 0.0,
   "history": [
-    {
-      "slug": "noaa-climate",
-      "timestamp": "2026-08-22T17:35:32.147349+00:00",
-      "status": "down",
-      "status_code": 400,
-      "latency_ms": 355,
-      "body_hash": "ceeafdf9a2fc31b8",
-      "schema_sample": [
-        "message",
-        "status"
-      ],
-      "error": null
-    },
     {
       "slug": "noaa-climate",
       "timestamp": "2026-08-22T17:56:18.689027+00:00",
@@ -8720,6 +8707,19 @@
       "status": "down",
       "status_code": 400,
       "latency_ms": 303,
+      "body_hash": "ceeafdf9a2fc31b8",
+      "schema_sample": [
+        "message",
+        "status"
+      ],
+      "error": null
+    },
+    {
+      "slug": "noaa-climate",
+      "timestamp": "2026-12-10T04:57:10.579183+00:00",
+      "status": "down",
+      "status_code": 400,
+      "latency_ms": 421,
       "body_hash": "ceeafdf9a2fc31b8",
       "schema_sample": [
         "message",
