@@ -2,23 +2,10 @@
   "slug": "data-gov-catalog",
   "name": "Data.gov Catalog API",
   "current_status": "down",
-  "current_latency_ms": 108,
-  "last_checked": "2026-12-14T10:53:32.603694+00:00",
+  "current_latency_ms": 191,
+  "last_checked": "2026-12-15T08:08:51.491417+00:00",
   "uptime_7d": 0.0,
   "history": [
-    {
-      "slug": "data-gov-catalog",
-      "timestamp": "2026-08-22T20:45:50.509413+00:00",
-      "status": "down",
-      "status_code": 404,
-      "latency_ms": 252,
-      "body_hash": "8645212e2a6dda61",
-      "schema_sample": [
-        "detail",
-        "message"
-      ],
-      "error": null
-    },
     {
       "slug": "data-gov-catalog",
       "timestamp": "2026-08-22T21:13:35.913050+00:00",
@@ -8732,6 +8719,19 @@
       "status": "down",
       "status_code": 404,
       "latency_ms": 108,
+      "body_hash": "8645212e2a6dda61",
+      "schema_sample": [
+        "detail",
+        "message"
+      ],
+      "error": null
+    },
+    {
+      "slug": "data-gov-catalog",
+      "timestamp": "2026-12-15T08:08:51.491417+00:00",
+      "status": "down",
+      "status_code": 404,
+      "latency_ms": 191,
       "body_hash": "8645212e2a6dda61",
       "schema_sample": [
         "detail",
