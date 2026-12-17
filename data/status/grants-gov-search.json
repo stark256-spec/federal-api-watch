@@ -2,34 +2,10 @@
   "slug": "grants-gov-search",
   "name": "Grants.gov Search API",
   "current_status": "up",
-  "current_latency_ms": 173,
-  "last_checked": "2026-12-17T15:31:01.455283+00:00",
+  "current_latency_ms": 329,
+  "last_checked": "2026-12-17T19:57:43.910722+00:00",
   "uptime_7d": 98.96,
   "history": [
-    {
-      "slug": "grants-gov-search",
-      "timestamp": "2026-08-22T23:17:24.653781+00:00",
-      "status": "up",
-      "status_code": 200,
-      "latency_ms": 147,
-      "body_hash": "e095a86ec63f7d70",
-      "schema_sample": [
-        "accessKey",
-        "agencies",
-        "dateRangeOptions",
-        "eligibilities",
-        "errorMsgs",
-        "fundingCategories",
-        "fundingInstruments",
-        "hitCount",
-        "oppHits",
-        "oppStatusOptions",
-        "searchParams",
-        "startRecord",
-        "suggestion"
-      ],
-      "error": null
-    },
     {
       "slug": "grants-gov-search",
       "timestamp": "2026-08-22T23:42:36.896030+00:00",
@@ -16033,6 +16009,30 @@
       "status_code": 200,
       "latency_ms": 173,
       "body_hash": "2d8d0fa891336ab8",
+      "schema_sample": [
+        "accessKey",
+        "agencies",
+        "dateRangeOptions",
+        "eligibilities",
+        "errorMsgs",
+        "fundingCategories",
+        "fundingInstruments",
+        "hitCount",
+        "oppHits",
+        "oppStatusOptions",
+        "searchParams",
+        "startRecord",
+        "suggestion"
+      ],
+      "error": null
+    },
+    {
+      "slug": "grants-gov-search",
+      "timestamp": "2026-12-17T19:57:43.910722+00:00",
+      "status": "up",
+      "status_code": 200,
+      "latency_ms": 329,
+      "body_hash": "2b3ded569335589b",
       "schema_sample": [
         "accessKey",
         "agencies",
