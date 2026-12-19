@@ -2,20 +2,10 @@
   "slug": "sam-gov-entity",
   "name": "SAM.gov Entity API",
   "current_status": "down",
-  "current_latency_ms": 142,
-  "last_checked": "2026-12-18T23:39:29.860890+00:00",
+  "current_latency_ms": 90,
+  "last_checked": "2026-12-19T02:39:11.110727+00:00",
   "uptime_7d": 0.0,
   "history": [
-    {
-      "slug": "sam-gov-entity",
-      "timestamp": "2026-08-23T04:59:28.572162+00:00",
-      "status": "down",
-      "status_code": 404,
-      "latency_ms": 183,
-      "body_hash": "e3b0c44298fc1c14",
-      "schema_sample": null,
-      "error": null
-    },
     {
       "slug": "sam-gov-entity",
       "timestamp": "2026-08-23T05:32:56.070137+00:00",
@@ -6722,6 +6712,16 @@
       "status": "down",
       "status_code": 404,
       "latency_ms": 142,
+      "body_hash": "e3b0c44298fc1c14",
+      "schema_sample": null,
+      "error": null
+    },
+    {
+      "slug": "sam-gov-entity",
+      "timestamp": "2026-12-19T02:39:11.110727+00:00",
+      "status": "down",
+      "status_code": 404,
+      "latency_ms": 90,
       "body_hash": "e3b0c44298fc1c14",
       "schema_sample": null,
       "error": null

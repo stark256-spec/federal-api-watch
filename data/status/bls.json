@@ -2,20 +2,10 @@
   "slug": "bls",
   "name": "BLS Public Data API",
   "current_status": "down",
-  "current_latency_ms": 404,
-  "last_checked": "2026-12-18T23:39:29.861528+00:00",
+  "current_latency_ms": 254,
+  "last_checked": "2026-12-19T02:39:11.111422+00:00",
   "uptime_7d": 0.0,
   "history": [
-    {
-      "slug": "bls",
-      "timestamp": "2026-08-23T04:59:28.573286+00:00",
-      "status": "down",
-      "status_code": 405,
-      "latency_ms": 97,
-      "body_hash": "070eedeaf57c259f",
-      "schema_sample": null,
-      "error": null
-    },
     {
       "slug": "bls",
       "timestamp": "2026-08-23T05:32:56.071200+00:00",
@@ -6723,6 +6713,16 @@
       "status_code": 415,
       "latency_ms": 404,
       "body_hash": "dd720d227c9db74c",
+      "schema_sample": null,
+      "error": null
+    },
+    {
+      "slug": "bls",
+      "timestamp": "2026-12-19T02:39:11.111422+00:00",
+      "status": "down",
+      "status_code": 415,
+      "latency_ms": 254,
+      "body_hash": "0f525fd2432cdda2",
       "schema_sample": null,
       "error": null
     }
