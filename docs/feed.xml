@@ -8,6 +8,14 @@
     <atom:link href="https://stark256-spec.github.io/federal-api-watch/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+      <title>FEC API: down → up</title>
+      <link>https://stark256-spec.github.io/federal-api-watch/</link>
+      <description>FEC API changed status from down to up</description>
+      <pubDate>2026-12-22T19:45:44.734395+00:00</pubDate>
+      <guid isPermaLink="false">fec-2026-12-22T19:45:44.734395+00:00</guid>
+    </item>
+    
+    <item>
       <title>FEC API: up → down</title>
       <link>https://stark256-spec.github.io/federal-api-watch/</link>
       <description>FEC API changed status from up to down</description>
@@ -333,14 +341,6 @@
       <description>FEC API changed status from up to down</description>
       <pubDate>2026-09-08T17:32:25.644653+00:00</pubDate>
       <guid isPermaLink="false">fec-2026-09-08T17:32:25.644653+00:00</guid>
-    </item>
-    
-    <item>
-      <title>FEC API: down → up</title>
-      <link>https://stark256-spec.github.io/federal-api-watch/</link>
-      <description>FEC API changed status from down to up</description>
-      <pubDate>2026-09-03T00:25:18.460578+00:00</pubDate>
-      <guid isPermaLink="false">fec-2026-09-03T00:25:18.460578+00:00</guid>
     </item>
     
     <item>
