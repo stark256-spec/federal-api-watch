@@ -2,22 +2,10 @@
   "slug": "regulations-gov",
   "name": "Regulations.gov API",
   "current_status": "down",
-  "current_latency_ms": 481,
-  "last_checked": "2026-12-28T23:14:39.148027+00:00",
+  "current_latency_ms": 266,
+  "last_checked": "2026-12-29T04:39:35.688491+00:00",
   "uptime_7d": 0.0,
   "history": [
-    {
-      "slug": "regulations-gov",
-      "timestamp": "2026-08-23T23:57:02.578386+00:00",
-      "status": "down",
-      "status_code": 400,
-      "latency_ms": 395,
-      "body_hash": "0a09bdcef1f80611",
-      "schema_sample": [
-        "errors"
-      ],
-      "error": null
-    },
     {
       "slug": "regulations-gov",
       "timestamp": "2026-08-24T01:07:24.994193+00:00",
@@ -8064,6 +8052,18 @@
       "status": "down",
       "status_code": 400,
       "latency_ms": 481,
+      "body_hash": "0a09bdcef1f80611",
+      "schema_sample": [
+        "errors"
+      ],
+      "error": null
+    },
+    {
+      "slug": "regulations-gov",
+      "timestamp": "2026-12-29T04:39:35.688491+00:00",
+      "status": "down",
+      "status_code": 400,
+      "latency_ms": 266,
       "body_hash": "0a09bdcef1f80611",
       "schema_sample": [
         "errors"
