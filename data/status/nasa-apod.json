@@ -2,29 +2,10 @@
   "slug": "nasa-apod",
   "name": "NASA APOD API",
   "current_status": "down",
-  "current_latency_ms": 767,
-  "last_checked": "2026-12-30T01:44:33.020356+00:00",
-  "uptime_7d": 51.49,
+  "current_latency_ms": 2624,
+  "last_checked": "2026-12-30T08:41:25.699732+00:00",
+  "uptime_7d": 51.34,
   "history": [
-    {
-      "slug": "nasa-apod",
-      "timestamp": "2026-08-24T04:27:01.907954+00:00",
-      "status": "up",
-      "status_code": 200,
-      "latency_ms": 477,
-      "body_hash": "cf38751e1f6cd25f",
-      "schema_sample": [
-        "copyright",
-        "date",
-        "explanation",
-        "hdurl",
-        "media_type",
-        "service_version",
-        "title",
-        "url"
-      ],
-      "error": null
-    },
     {
       "slug": "nasa-apod",
       "timestamp": "2026-08-24T05:10:39.419282+00:00",
@@ -10368,6 +10349,16 @@
       "status_code": 503,
       "latency_ms": 767,
       "body_hash": "2f85832e31ca5771",
+      "schema_sample": null,
+      "error": null
+    },
+    {
+      "slug": "nasa-apod",
+      "timestamp": "2026-12-30T08:41:25.699732+00:00",
+      "status": "down",
+      "status_code": 503,
+      "latency_ms": 2624,
+      "body_hash": "9deff96f9b5925fa",
       "schema_sample": null,
       "error": null
     }
