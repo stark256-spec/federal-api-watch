@@ -2,24 +2,10 @@
   "slug": "fec",
   "name": "FEC API",
   "current_status": "up",
-  "current_latency_ms": 469,
-  "last_checked": "2026-12-31T02:56:11.159273+00:00",
+  "current_latency_ms": 407,
+  "last_checked": "2026-12-31T10:05:06.122719+00:00",
   "uptime_7d": 99.11,
   "history": [
-    {
-      "slug": "fec",
-      "timestamp": "2026-08-24T07:43:17.550679+00:00",
-      "status": "up",
-      "status_code": 200,
-      "latency_ms": 472,
-      "body_hash": "9e7dc80ef7982d55",
-      "schema_sample": [
-        "api_version",
-        "pagination",
-        "results"
-      ],
-      "error": null
-    },
     {
       "slug": "fec",
       "timestamp": "2026-08-24T08:26:20.756408+00:00",
@@ -9390,6 +9376,20 @@
       "status": "up",
       "status_code": 200,
       "latency_ms": 469,
+      "body_hash": "c72ac0a87bb46820",
+      "schema_sample": [
+        "api_version",
+        "pagination",
+        "results"
+      ],
+      "error": null
+    },
+    {
+      "slug": "fec",
+      "timestamp": "2026-12-31T10:05:06.122719+00:00",
+      "status": "up",
+      "status_code": 200,
+      "latency_ms": 407,
       "body_hash": "c72ac0a87bb46820",
       "schema_sample": [
         "api_version",
