@@ -2,20 +2,10 @@
   "slug": "census-acs",
   "name": "Census Bureau ACS API",
   "current_status": "up",
-  "current_latency_ms": 126,
-  "last_checked": "2027-01-01T11:50:26.310120+00:00",
+  "current_latency_ms": 190,
+  "last_checked": "2027-01-01T19:17:05.400294+00:00",
   "uptime_7d": 97.32,
   "history": [
-    {
-      "slug": "census-acs",
-      "timestamp": "2026-08-24T11:19:21.798675+00:00",
-      "status": "up",
-      "status_code": 200,
-      "latency_ms": 499,
-      "body_hash": "c2f4687e09b80676",
-      "schema_sample": null,
-      "error": null
-    },
     {
       "slug": "census-acs",
       "timestamp": "2026-08-24T11:50:52.759188+00:00",
@@ -6723,6 +6713,16 @@
       "status_code": 200,
       "latency_ms": 126,
       "body_hash": "a1479bb54327906c",
+      "schema_sample": null,
+      "error": null
+    },
+    {
+      "slug": "census-acs",
+      "timestamp": "2027-01-01T19:17:05.400294+00:00",
+      "status": "up",
+      "status_code": 200,
+      "latency_ms": 190,
+      "body_hash": "dd23730b0744a684",
       "schema_sample": null,
       "error": null
     }
